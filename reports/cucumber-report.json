@@ -1,0 +1,853 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality;successful-login",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Successful login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 92782500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user is on login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6360397000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user enters valid username and password",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 552632700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "user should be navigated to dashboard",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 49283600
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 44241599
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;invalid-login",
+        "keyword": "Scenario",
+        "line": 8,
+        "name": "Invalid login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 68524400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 9,
+            "name": "user is on login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 18945427600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 10,
+            "name": "user enters invalid credentials",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2471479400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "error message should be displayed",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 37122500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 9559900
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;login-with-multiple-credentials",
+        "keyword": "Scenario Outline",
+        "line": 13,
+        "name": "Login with multiple credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 80255000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 14,
+            "name": "user is on login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8554264700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 15,
+            "name": "user enters \"<username>\" and \"<password>\"",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:60"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2187748200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "login result should be \"<result>\"",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:64"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 35126799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 5522600
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;verify-error-message-visibility",
+        "keyword": "Scenario",
+        "line": 18,
+        "name": "Verify error message visibility",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 68786899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 19,
+            "name": "user is on login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 22805330600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "user enters invalid credentials",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2219295200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "error message should be displayed",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 39675499
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 5271899
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;successful-logout",
+        "keyword": "Scenario",
+        "line": 33,
+        "name": "Successful logout",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 70822699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 24,
+            "name": "user is on login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 12239768400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 25,
+            "name": "user enters valid username and password",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 857222500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 26,
+            "name": "user should be navigated to dashboard",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 44995599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 27,
+            "name": "user clicks logout button",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2634460500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 28,
+            "name": "user should be redirected to login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 25375899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 4944799
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;successful-logout",
+        "keyword": "Scenario",
+        "line": 34,
+        "name": "Successful logout",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 67654999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 24,
+            "name": "user is on login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8369004300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 25,
+            "name": "user enters valid username and password",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:43"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 794533500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 26,
+            "name": "user should be navigated to dashboard",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:51"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 39730700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 27,
+            "name": "user clicks logout button",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:74"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2675431599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 28,
+            "name": "user should be redirected to login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:78"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 23675100
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 5283599
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login functionality",
+    "tags": [],
+    "uri": "features\\login.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "form-submission;successful-form-submission",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Successful form submission",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 68892500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "user is on form page",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2489682099
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "name",
+                      "Sayee"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "email",
+                      "sayee@test.com"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "When ",
+            "line": 6,
+            "name": "user fills the form with following data:",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 121785000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "form should be submitted successfully",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5386899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 7742699
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "form-submission;submit-form-with-empty-name",
+        "keyword": "Scenario",
+        "line": 12,
+        "name": "Submit form with empty name",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 70611499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 13,
+            "name": "user is on form page",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2171666400
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "name",
+                      ""
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "email",
+                      "sayee@test.com"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "When ",
+            "line": 14,
+            "name": "user fills the form with following data:",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 125114099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "form validation message should be displayed",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 696299
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 5753100
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "form-submission;submit-form-with-invalid-email",
+        "keyword": "Scenario",
+        "line": 20,
+        "name": "Submit form with invalid email",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 69514900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 21,
+            "name": "user is on form page",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2298032299
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "name",
+                      "Sayee"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "email",
+                      "invalid123"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "When ",
+            "line": 22,
+            "name": "user fills the form with following data:",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 140776400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 26,
+            "name": "form validation message should be displayed",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 288799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 5188399
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "form-submission;multiple-form-submissions",
+        "keyword": "Scenario Outline",
+        "line": 35,
+        "name": "Multiple form submissions",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 72294700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 29,
+            "name": "user is on form page",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2403549700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 30,
+            "name": "user enters form details \"Sayee\" and \"sayee@test.com\"",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 136609400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 31,
+            "name": "form result should be \"success\"",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 365900
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 4936400
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "form-submission;multiple-form-submissions",
+        "keyword": "Scenario Outline",
+        "line": 36,
+        "name": "Multiple form submissions",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 76806499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 29,
+            "name": "user is on form page",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2014350900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 30,
+            "name": "user enters form details \"Test\" and \"invalid123\"",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 131473599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 31,
+            "name": "form result should be \"failure\"",
+            "match": {
+              "location": "step-definitions\\form.steps.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 350699
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 5922099
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "form-submission",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Form Submission",
+    "tags": [],
+    "uri": "features\\form.feature"
+  }
+]
